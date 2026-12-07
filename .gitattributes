@@ -1,0 +1,9 @@
+# Normalise line endings so shell and Python files behave the same on
+# Windows (editing) and Termux/Linux (running).
+* text=auto
+
+*.sh   text eol=lf
+*.py   text eol=lf
+*.ino  text eol=lf
+*.h    text eol=lf
+*.md   text eol=lf

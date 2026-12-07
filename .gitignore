@@ -1,0 +1,33 @@
+# --- credentials --------------------------------------------------------
+# Real values live in these files, which are never committed.
+secrets.h
+config.py
+*.env
+.env
+
+# --- build output ------------------------------------------------------
+build/
+*.bin
+*.elf
+*.map
+.pio/
+
+# --- editors / OS ------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- python ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- local scratch -----------------------------------------------------
+*.log
+*.bak
+*.bak-*
+*_SEBELUM_*
